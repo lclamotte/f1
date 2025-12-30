@@ -1,0 +1,90 @@
+.globe-container {
+    width: 100%;
+    height: 100vh;
+    background: radial-gradient(circle at 50% 50%, #4a5a8a 0%, #1a1f35 100%);
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: 1;
+}
+
+.globe-tooltip {
+    background: rgba(0, 0, 0, 0.8);
+    padding: 8px 12px;
+    border-radius: 4px;
+    color: white;
+    font-family: 'Arial', sans-serif;
+    pointer-events: none;
+    backdrop-filter: blur(4px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.tooltip-name {
+    font-weight: bold;
+    font-size: 14px;
+}
+
+/* 3D Pin Styles */
+.pin-container {
+    position: relative;
+    transform: translate(-50%, -100%);
+    /* Center bottom anchor */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    cursor: pointer;
+    transition: transform 0.2s;
+    pointer-events: auto;
+}
+
+.pin-container:hover {
+    transform: translate(-50%, -115%) scale(1.1);
+    z-index: 100;
+}
+
+.pin-head {
+    width: 30px;
+    height: 30px;
+    background: #ff3333;
+    /* Red pin color */
+    border-radius: 50% 50% 50% 0;
+    transform: rotate(-45deg);
+    /* Teardrop shape */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.3), inset -2px -2px 5px rgba(0, 0, 0, 0.2);
+    border: 2px solid white;
+    position: relative;
+    z-index: 2;
+}
+
+.pin-flag {
+    width: 20px;
+    height: 15px;
+    object-fit: cover;
+    transform: rotate(45deg);
+    /* Counter-rotate image */
+    border-radius: 2px;
+    box-shadow: 0 0 2px rgba(0, 0, 0, 0.3);
+}
+
+.pin-stick {
+    width: 3px;
+    height: 15px;
+    background: #777;
+    /* Metal stick */
+    margin-top: -5px;
+    /* Connect to head */
+    z-index: 1;
+    background: linear-gradient(90deg, #555, #999, #555);
+}
+
+.pin-base {
+    width: 10px;
+    height: 4px;
+    background: rgba(0, 0, 0, 0.3);
+    border-radius: 50%;
+    margin-top: -2px;
+    filter: blur(1px);
+}

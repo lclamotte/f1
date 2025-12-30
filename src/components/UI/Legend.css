@@ -1,0 +1,52 @@
+.legend {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-xs);
+    padding: var(--space-md);
+    background: var(--bg-glass);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border: 1px solid var(--border-subtle);
+    border-radius: var(--radius-md);
+}
+
+.legend-item {
+    display: flex;
+    align-items: center;
+    gap: var(--space-sm);
+}
+
+.legend-dot {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    flex-shrink: 0;
+}
+
+.legend-dot.purple {
+    background: var(--color-purple);
+    box-shadow: 0 0 10px var(--color-purple);
+    animation: pulse-glow 2s ease-in-out infinite;
+}
+
+.legend-dot.green {
+    background: var(--color-green);
+    box-shadow: 0 0 8px var(--color-green);
+}
+
+.legend-dot.yellow {
+    background: var(--color-yellow);
+    box-shadow: 0 0 6px var(--color-yellow);
+    opacity: 0.8;
+}
+
+.legend-dot.red {
+    background: var(--color-red);
+    box-shadow: 0 0 6px var(--color-red);
+    animation: blink-warning 1.5s ease-in-out infinite;
+}
+
+.legend-text {
+    font-size: 12px;
+    color: var(--text-secondary);
+}
